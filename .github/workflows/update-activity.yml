@@ -1,0 +1,52 @@
+name: Update activity
+
+on:
+  schedule:
+    - cron: "17 6 * * 1" # Mondays, 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Update the number in README
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          set -euo pipefail
+          from=$(date -u -d '29 days ago' +%Y-%m-%dT00:00:00Z)
+          to=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          count=$(gh api graphql -f login="$LOGIN" -f from="$from" -f to="$to" -f query='
+            query($login: String!, $from: DateTime!, $to: DateTime!) {
+              user(login: $login) {
+                contributionsCollection(from: $from, to: $to) {
+                  contributionCalendar { totalContributions }
+                }
+              }
+            }' --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
+
+          if ! [[ "$count" =~ ^[1-9][0-9]*$ ]]; then
+            echo "Unexpected count: '$count'. README left as it is."
+            exit 1
+          fi
+          if ! grep -qE '^[0-9]+ contributions in the last 30 days' README.md; then
+            echo "The activity line is not in README. Nothing to update."
+            exit 0
+          fi
+
+          sed -i -E "s/^[0-9]+ contributions in the last 30 days/$count contributions in the last 30 days/" README.md
+          if git diff --quiet -- README.md; then
+            echo "Still $count. Nothing to commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "activity: $count contributions in the last 30 days" -- README.md
+          git push
