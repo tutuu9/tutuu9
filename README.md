@@ -1,37 +1,40 @@
 # hey, i'm taras.
 
-backend engineer-ish.
-team lead when somebody has to be.
-co-founder of feloza.
+backend engineer-ish. team lead when somebody has to be.  
+software development graduate · it step academy (2022–2026) · gdańsk, poland.
 
-software development graduate · it step academy (2022–2026).
-based in gdańsk, poland.
+634 contributions in the last 30 days. sleep is on the roadmap.
 
-building products, dev tools & things that save me time.
+most of my tools work the same way: ai proposes, a human approves.
 
-selected projects:
+**now** · december 2026
 
-**[AgentGate](https://github.com/tutuu9/AgentGate)**  
-github issues → approved plans → code → reviewed pull requests · codex & claude code
+- [feloza](https://feloza.pl) · tools for restaurants in poland. co-founder. launching soon.
+- [finoryt](https://github.com/tutuu9/Finoryt) · self-hosted finances & polish crypto taxes. voluntarily.
 
-**[CommitMemo](https://github.com/tutuu9/CommitMemo)**  
-local git history → daily & weekly work journals · available on npm
+**fresh**
 
-**[ZdajEgzaminINF](https://github.com/tutuu9/ZdajEgzaminINF)**  
-an interactive polish coding workshop for INF.03 exam prep
+- [infrapilot](https://github.com/tutuu9/InfraPilot) · watches servers, explains what broke, restarts nothing without asking.
+- [careerpilot](https://github.com/tutuu9/CareerPilot) · job search on my own machine. every match score comes with receipts.
+- [daypilot](https://github.com/tutuu9/DayPilot) · tasks, goals, calendar & a daily ai briefing. self-hosted.
+- [tapask](https://github.com/tutuu9/TapAsk) · ask an llm from a garmin watch. yes, monkey c is a real language.
 
-**[QResto](https://github.com/QRestoUA)**  
-graduation project · team lead & backend · payments · realtime · analytics
+**shipped**
 
-**[Feloza](https://feloza.pl)**  
-building digital solutions for restaurants in poland.
+- [agentgate](https://github.com/tutuu9/AgentGate) · github issue → approved plan → code → reviewed pr. ai writes, i approve.
+- [commitmemo](https://github.com/tutuu9/CommitMemo) · git history → work journal, for when you forget what you did on monday. on npm.
+- [zdajegzamininf](https://github.com/tutuu9/ZdajEgzaminINF) · real INF.03 exam papers in the browser. built it because i have to pass it too. [live](https://zdajegzamin.sbs)
+- [qresto](https://github.com/QRestoUA) · graduation project. 7 people, 200 merged prs, 104 of them mine. graded 11/12.
 
-...and a bunch of other public & private projects.
+**helped out**
 
-mostly using:
+- [info-kierowca-notifier](https://github.com/FilipNowakowicz/info-kierowca-notifier) · finds earlier driving exam slots. not my project, but 10 merged prs are.
 
-`typescript` `node.js` `nestjs` `postgresql` `prisma` `docker`
+older rest apis are still in the [repos](https://github.com/tutuu9?tab=repositories). everyone starts somewhere.
 
-find me on [linkedin](https://www.linkedin.com/in/tutuu9/).
+mostly using: `typescript` `node.js` `nestjs` `postgresql` `prisma` `docker`
+
+found an older cv of mine? this page is newer.  
+[linkedin](https://www.linkedin.com/in/tutuu9/)
 
 > if it works locally, we're halfway there.
