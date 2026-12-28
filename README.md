@@ -3,7 +3,7 @@
 backend engineer-ish. team lead when somebody has to be.  
 software development graduate · it step academy (2022–2026) · gdańsk, poland.
 
-641 contributions in the last 30 days. sleep is on the roadmap.
+636 contributions in the last 30 days. sleep is on the roadmap.
 
 most of my tools work the same way: ai proposes, a human approves.
 
